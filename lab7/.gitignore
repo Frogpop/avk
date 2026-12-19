@@ -1,0 +1,6 @@
+build/
+*.exe
+/bench.s
+results/vtune-*/
+__pycache__/
+*.ps1

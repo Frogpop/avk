@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="990">
+<rect width="100%" height="100%" fill="white"/>
+<text x="80" y="27" font-size="17" font-family="sans-serif">B: abs; 0=random, 1=predictable, 2=alternating</text>
+<text x="10" y="37" font-size="13" font-family="sans-serif">ns/op</text>
+<path d="M80,265.0h650" stroke="#ddd"/>
+<text x="10" y="269.0" font-size="13" font-family="sans-serif">0.00</text>
+<path d="M80,221.0h650" stroke="#ddd"/>
+<text x="10" y="225.0" font-size="13" font-family="sans-serif">0.86</text>
+<path d="M80,177.0h650" stroke="#ddd"/>
+<text x="10" y="181.0" font-size="13" font-family="sans-serif">1.73</text>
+<path d="M80,133.0h650" stroke="#ddd"/>
+<text x="10" y="137.0" font-size="13" font-family="sans-serif">2.59</text>
+<path d="M80,89.0h650" stroke="#ddd"/>
+<text x="10" y="93.0" font-size="13" font-family="sans-serif">3.46</text>
+<path d="M80,45.0h650" stroke="#ddd"/>
+<text x="10" y="49.0" font-size="13" font-family="sans-serif">4.32</text>
+<text x="176.33333333333331" y="288" font-size="13" font-family="sans-serif">0</text>
+<text x="393.0" y="288" font-size="13" font-family="sans-serif">1</text>
+<text x="609.6666666666666" y="288" font-size="13" font-family="sans-serif">2</text>
+<text x="755" y="45" font-size="13" font-family="sans-serif">if</text>
+<rect x="738" y="35" width="10" height="10" fill="#1565c0"/>
+<rect x="107.08333333333331" y="68.57142857142858" width="52.166666666666664" height="196.42857142857142" fill="#1565c0"/>
+<rect x="323.75" y="198.79882311595503" width="52.166666666666664" height="66.20117688404495" fill="#1565c0"/>
+<rect x="540.4166666666666" y="194.75957442536256" width="52.166666666666664" height="70.24042557463741" fill="#1565c0"/>
+<text x="755" y="67" font-size="13" font-family="sans-serif">ternary</text>
+<rect x="738" y="57" width="10" height="10" fill="#d84315"/>
+<rect x="161.24999999999997" y="217.51921597185037" width="52.166666666666664" height="47.48078402814963" fill="#d84315"/>
+<rect x="377.9166666666667" y="212.97505551242386" width="52.166666666666664" height="52.024944487576114" fill="#d84315"/>
+<rect x="594.5833333333333" y="213.94603964801516" width="52.166666666666664" height="51.05396035198484" fill="#d84315"/>
+<text x="755" y="89" font-size="13" font-family="sans-serif">mask</text>
+<rect x="738" y="79" width="10" height="10" fill="#2e7d32"/>
+<rect x="215.41666666666666" y="207.12979900978257" width="52.166666666666664" height="57.87020099021743" fill="#2e7d32"/>
+<rect x="432.0833333333333" y="207.5958261709957" width="52.166666666666664" height="57.404173829004286" fill="#2e7d32"/>
+<rect x="648.75" y="176.44692707570027" width="52.166666666666664" height="88.55307292429973" fill="#2e7d32"/>
+<text x="80" y="357" font-size="17" font-family="sans-serif">B: relu; 0=random, 1=predictable, 2=alternating</text>
+<text x="10" y="367" font-size="13" font-family="sans-serif">ns/op</text>
+<path d="M80,595.0h650" stroke="#ddd"/>
+<text x="10" y="599.0" font-size="13" font-family="sans-serif">0.00</text>
+<path d="M80,551.0h650" stroke="#ddd"/>
+<text x="10" y="555.0" font-size="13" font-family="sans-serif">0.28</text>
+<path d="M80,507.0h650" stroke="#ddd"/>
+<text x="10" y="511.0" font-size="13" font-family="sans-serif">0.57</text>
+<path d="M80,463.0h650" stroke="#ddd"/>
+<text x="10" y="467.0" font-size="13" font-family="sans-serif">0.85</text>
+<path d="M80,419.0h650" stroke="#ddd"/>
+<text x="10" y="423.0" font-size="13" font-family="sans-serif">1.13</text>
+<path d="M80,375.0h650" stroke="#ddd"/>
+<text x="10" y="379.0" font-size="13" font-family="sans-serif">1.42</text>
+<text x="176.33333333333331" y="618" font-size="13" font-family="sans-serif">0</text>
+<text x="393.0" y="618" font-size="13" font-family="sans-serif">1</text>
+<text x="609.6666666666666" y="618" font-size="13" font-family="sans-serif">2</text>
+<text x="755" y="375" font-size="13" font-family="sans-serif">if</text>
+<rect x="738" y="365" width="10" height="10" fill="#1565c0"/>
+<rect x="107.08333333333331" y="398.57142857142856" width="52.166666666666664" height="196.42857142857142" fill="#1565c0"/>
+<rect x="323.75" y="443.0312997574676" width="52.166666666666664" height="151.9687002425324" fill="#1565c0"/>
+<rect x="540.4166666666666" y="438.8280726074265" width="52.166666666666664" height="156.17192739257348" fill="#1565c0"/>
+<text x="755" y="397" font-size="13" font-family="sans-serif">ternary</text>
+<rect x="738" y="387" width="10" height="10" fill="#d84315"/>
+<rect x="161.24999999999997" y="446.3465754427468" width="52.166666666666664" height="148.65342455725315" fill="#d84315"/>
+<rect x="377.9166666666667" y="443.14970242171535" width="52.166666666666664" height="151.85029757828465" fill="#d84315"/>
+<rect x="594.5833333333333" y="436.63755371540464" width="52.166666666666664" height="158.3624462845954" fill="#d84315"/>
+<text x="755" y="419" font-size="13" font-family="sans-serif">mask</text>
+<rect x="738" y="409" width="10" height="10" fill="#2e7d32"/>
+<rect x="215.41666666666666" y="446.7610539054771" width="52.166666666666664" height="148.23894609452287" fill="#2e7d32"/>
+<rect x="432.0833333333333" y="424.9749562346873" width="52.166666666666664" height="170.0250437653127" fill="#2e7d32"/>
+<rect x="648.75" y="406.7410773878235" width="52.166666666666664" height="188.25892261217646" fill="#2e7d32"/>
+<text x="80" y="687" font-size="17" font-family="sans-serif">B: max; 0=random, 1=predictable, 2=alternating</text>
+<text x="10" y="697" font-size="13" font-family="sans-serif">ns/op</text>
+<path d="M80,925.0h650" stroke="#ddd"/>
+<text x="10" y="929.0" font-size="13" font-family="sans-serif">0.00</text>
+<path d="M80,881.0h650" stroke="#ddd"/>
+<text x="10" y="885.0" font-size="13" font-family="sans-serif">0.43</text>
+<path d="M80,837.0h650" stroke="#ddd"/>
+<text x="10" y="841.0" font-size="13" font-family="sans-serif">0.87</text>
+<path d="M80,793.0h650" stroke="#ddd"/>
+<text x="10" y="797.0" font-size="13" font-family="sans-serif">1.30</text>
+<path d="M80,749.0h650" stroke="#ddd"/>
+<text x="10" y="753.0" font-size="13" font-family="sans-serif">1.73</text>
+<path d="M80,705.0h650" stroke="#ddd"/>
+<text x="10" y="709.0" font-size="13" font-family="sans-serif">2.16</text>
+<text x="176.33333333333331" y="948" font-size="13" font-family="sans-serif">0</text>
+<text x="393.0" y="948" font-size="13" font-family="sans-serif">1</text>
+<text x="609.6666666666666" y="948" font-size="13" font-family="sans-serif">2</text>
+<text x="755" y="705" font-size="13" font-family="sans-serif">if</text>
+<rect x="738" y="695" width="10" height="10" fill="#1565c0"/>
+<rect x="107.08333333333331" y="728.5714285714286" width="52.166666666666664" height="196.42857142857142" fill="#1565c0"/>
+<rect x="323.75" y="823.0030129826539" width="52.166666666666664" height="101.99698701734606" fill="#1565c0"/>
+<rect x="540.4166666666666" y="825.4860316979393" width="52.166666666666664" height="99.51396830206065" fill="#1565c0"/>
+<text x="755" y="727" font-size="13" font-family="sans-serif">ternary</text>
+<rect x="738" y="717" width="10" height="10" fill="#d84315"/>
+<rect x="161.24999999999997" y="765.0792475203967" width="52.166666666666664" height="159.9207524796033" fill="#d84315"/>
+<rect x="377.9166666666667" y="815.32117370511" width="52.166666666666664" height="109.67882629488994" fill="#d84315"/>
+<rect x="594.5833333333333" y="823.8565506914592" width="52.166666666666664" height="101.14344930854078" fill="#d84315"/>
+<text x="755" y="749" font-size="13" font-family="sans-serif">mask</text>
+<rect x="738" y="739" width="10" height="10" fill="#2e7d32"/>
+<rect x="215.41666666666666" y="816.3687423947653" width="52.166666666666664" height="108.63125760523477" fill="#2e7d32"/>
+<rect x="432.0833333333333" y="817.6878461635383" width="52.166666666666664" height="107.31215383646163" fill="#2e7d32"/>
+<rect x="648.75" y="824.6712460382681" width="52.166666666666664" height="100.32875396173189" fill="#2e7d32"/>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="330">
+<rect width="100%" height="100%" fill="white"/>
+<text x="80" y="27" font-size="17" font-family="sans-serif">D: X = array elements (log2)</text>
+<text x="10" y="37" font-size="13" font-family="sans-serif">ns/op</text>
+<path d="M80,265.0h650" stroke="#ddd"/>
+<text x="10" y="269.0" font-size="13" font-family="sans-serif">0.00</text>
+<path d="M80,221.0h650" stroke="#ddd"/>
+<text x="10" y="225.0" font-size="13" font-family="sans-serif">126.59</text>
+<path d="M80,177.0h650" stroke="#ddd"/>
+<text x="10" y="181.0" font-size="13" font-family="sans-serif">253.18</text>
+<path d="M80,133.0h650" stroke="#ddd"/>
+<text x="10" y="137.0" font-size="13" font-family="sans-serif">379.77</text>
+<path d="M80,89.0h650" stroke="#ddd"/>
+<text x="10" y="93.0" font-size="13" font-family="sans-serif">506.36</text>
+<path d="M80,45.0h650" stroke="#ddd"/>
+<text x="10" y="49.0" font-size="13" font-family="sans-serif">632.95</text>
+<text x="68.0" y="288" font-size="13" font-family="sans-serif">1024</text>
+<text x="176.33333333333331" y="288" font-size="13" font-family="sans-serif">4096</text>
+<text x="284.66666666666663" y="288" font-size="13" font-family="sans-serif">16384</text>
+<text x="393.0" y="288" font-size="13" font-family="sans-serif">65536</text>
+<text x="501.33333333333326" y="288" font-size="13" font-family="sans-serif">262144</text>
+<text x="609.6666666666667" y="288" font-size="13" font-family="sans-serif">1048576</text>
+<text x="718.0" y="288" font-size="13" font-family="sans-serif">4194304</text>
+<text x="755" y="45" font-size="13" font-family="sans-serif">branchy</text>
+<rect x="738" y="35" width="10" height="10" fill="#1565c0"/>
+<polyline points="80.0,247.18925259423872 188.33333333333331,243.33060428253492 296.66666666666663,240.76383772330612 405.0,234.10248621134858 513.3333333333333,227.30797718215035 621.6666666666667,203.4813672440006 730.0,128.34253839624904" fill="none" stroke="#1565c0" stroke-width="2"/>
+<text x="755" y="67" font-size="13" font-family="sans-serif">branchless</text>
+<rect x="738" y="57" width="10" height="10" fill="#d84315"/>
+<polyline points="80.0,259.69827329615725 188.33333333333331,258.54945509752145 296.66666666666663,256.0379535346047 405.0,251.1456400553299 513.3333333333333,243.38715545253083 621.6666666666667,201.1879714238369 730.0,68.57142857142858" fill="none" stroke="#d84315" stroke-width="2"/>
+<text x="755" y="89" font-size="13" font-family="sans-serif">prefetch</text>
+<rect x="738" y="79" width="10" height="10" fill="#2e7d32"/>
+<polyline points="80.0,259.90073802702096 188.33333333333331,257.1829135361321 296.66666666666663,254.11591119390317 405.0,246.7991299485447 513.3333333333333,241.25444545400708 621.6666666666667,197.85851216324897 730.0,80.5719759267935" fill="none" stroke="#2e7d32" stroke-width="2"/>
+<text x="755" y="111" font-size="13" font-family="sans-serif">eytzinger</text>
+<rect x="738" y="101" width="10" height="10" fill="#7b1fa2"/>
+<polyline points="80.0,260.4994776391168 188.33333333333331,259.660178509527 296.66666666666663,258.4822680914664 405.0,255.97636255218362 513.3333333333333,253.15961713427117 621.6666666666667,217.48139740218164 730.0,201.08515750113833" fill="none" stroke="#7b1fa2" stroke-width="2"/>
+</svg>
