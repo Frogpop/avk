@@ -1,0 +1,6 @@
+flags,ns_per_element,text_bytes,vector_instructions
+O0,2.552655,1029,
+O1,0.661303,921,
+O2,0.677389,884,
+O3,0.488251,1368,"movdqa, movdqu, paddd"
+native,0.593845,1500,"vmovdqu, vpaddd"
