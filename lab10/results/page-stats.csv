@@ -1,0 +1,5 @@
+mode,phase,bytes,anon_huge_kib,resident_kib,kernel_page_kib,mmu_page_kib,global_anon_huge_kib,collapse_error
+base,prepared,1073741824,0,1048576,4,4,0,0
+base,finished,1073741824,0,1048576,4,4,0,0
+huge,prepared,1073741824,1048576,1048576,4,4,1048576,0
+huge,finished,1073741824,1048576,1048576,4,4,1048576,0
